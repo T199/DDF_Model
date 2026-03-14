@@ -1,0 +1,38 @@
+<suite name="Suite">
+<listeners>
+<listener class-name="listener.MyTestNGListener"></listener>
+</listeners>
+  <test name ="Login Test">
+    <classes>
+      <class name="testcases.rediff.Session">
+        <methods>
+          <include name="doLogin"/>
+        </methods>
+      </class>
+       <class name="testcases.rediff.PortfolioManagement">
+        <methods>
+          <include name="createPortfolio"/>
+        </methods>
+      </class>
+      <class name="testcases.rediff.PortfolioManagement">
+        <methods>
+        		<include name="formpage"/>
+          	<include name="regipage"/>
+          	<include name="logout"/>
+        </methods>
+      </class>
+    </classes>
+   
+  </test>
+  <test name ="Homepage Test">
+    <classes>
+      <class name="testcases.rediff.Homepage">
+        <methods>
+          <include name="homepage"/>
+          <include name="addCart"/>
+        </methods>
+      </class>
+    </classes>
+  </test>
+
+</suite>

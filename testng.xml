@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test  name="Test A">
+    <classes>
+      <class name="testcases.testA"/>
+      <methods>
+      <include name="regi_test"/>
+      <include name="temp_test"/>
+      </methods>
+    </classes>
+  </test> <!-- Test -->
+  <test name="Test B">
+    <classes>
+      <class name="testcases.testB"/>
+      <methods>
+      <include name="testb"/>
+      </methods>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

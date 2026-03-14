@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="5" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-14T15:58:14 IST" name="Suite" finished-at="2026-03-14T15:58:39 IST" duration-ms="25006">
+    <groups>
+    </groups>
+    <test started-at="2026-03-14T15:58:14 IST" name="Login Test" finished-at="2026-03-14T15:58:38 IST" duration-ms="23781">
+      <class name="testcases.rediff.Session">
+        <test-method is-config="true" signature="beforetest(org.testng.ITestContext)[pri:0, instance:testcases.rediff.Session@515c6049]" started-at="2026-03-14T15:58:14 IST" name="beforetest" finished-at="2026-03-14T15:58:14 IST" duration-ms="301" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d2de489]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforetest -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestContext)[pri:0, instance:testcases.rediff.Session@515c6049]" started-at="2026-03-14T15:58:14 IST" name="beforemethod" finished-at="2026-03-14T15:58:14 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d2de489]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="doLogin(org.testng.ITestContext)[pri:0, instance:testcases.rediff.Session@515c6049]" started-at="2026-03-14T15:58:14 IST" name="doLogin" finished-at="2026-03-14T15:58:22 IST" duration-ms="7812" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d2de489]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doLogin -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testcases.rediff.Session@515c6049]" started-at="2026-03-14T15:58:37 IST" name="quit" finished-at="2026-03-14T15:58:38 IST" duration-ms="397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testcases.rediff.Session -->
+      <class name="testcases.rediff.PortfolioManagement">
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestContext)[pri:0, instance:testcases.rediff.PortfolioManagement@618b19ad]" started-at="2026-03-14T15:58:22 IST" name="beforemethod" finished-at="2026-03-14T15:58:22 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d2de489]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="createPortfolio(org.testng.ITestContext)[pri:0, instance:testcases.rediff.PortfolioManagement@618b19ad]" started-at="2026-03-14T15:58:22 IST" name="createPortfolio" finished-at="2026-03-14T15:58:34 IST" duration-ms="11413" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d2de489]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createPortfolio -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestContext)[pri:0, instance:testcases.rediff.PortfolioManagement@618b19ad]" started-at="2026-03-14T15:58:34 IST" name="beforemethod" finished-at="2026-03-14T15:58:34 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d2de489]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="formpage()[pri:0, instance:testcases.rediff.PortfolioManagement@618b19ad]" started-at="2026-03-14T15:58:34 IST" name="formpage" finished-at="2026-03-14T15:58:34 IST" duration-ms="243" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+some fields are empty]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+some fields are empty
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at Keywords.GenericKeywords.assertAll(GenericKeywords.java:113)
+at Keywords.GenericKeywords.reportFailure(GenericKeywords.java:109)
+at testcases.rediff.PortfolioManagement.formpage(PortfolioManagement.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- formpage -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestContext)[pri:0, instance:testcases.rediff.PortfolioManagement@618b19ad]" started-at="2026-03-14T15:58:34 IST" name="beforemethod" finished-at="2026-03-14T15:58:34 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d2de489]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="regipage()[pri:0, instance:testcases.rediff.PortfolioManagement@618b19ad]" started-at="2026-03-14T15:58:34 IST" name="regipage" finished-at="2026-03-14T15:58:34 IST" duration-ms="4" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+some fields are empty,
+please fill Mandatory fields]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+some fields are empty,
+please fill Mandatory fields
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at Keywords.GenericKeywords.assertAll(GenericKeywords.java:113)
+at Keywords.GenericKeywords.reportFailure(GenericKeywords.java:109)
+at testcases.rediff.PortfolioManagement.regipage(PortfolioManagement.java:43)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- regipage -->
+        <test-method signature="logout()[pri:0, instance:testcases.rediff.PortfolioManagement@618b19ad]" started-at="2026-03-14T15:58:34 IST" name="logout" finished-at="2026-03-14T15:58:37 IST" duration-ms="3136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestContext)[pri:0, instance:testcases.rediff.PortfolioManagement@618b19ad]" started-at="2026-03-14T15:58:34 IST" name="beforemethod" finished-at="2026-03-14T15:58:34 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@d2de489]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+      </class> <!-- testcases.rediff.PortfolioManagement -->
+    </test> <!-- Login Test -->
+    <test started-at="2026-03-14T15:58:39 IST" name="Homepage Test" finished-at="2026-03-14T15:58:39 IST" duration-ms="33">
+      <class name="testcases.rediff.Homepage">
+        <test-method is-config="true" signature="beforetest(org.testng.ITestContext)[pri:0, instance:testcases.rediff.Homepage@ba2f4ec]" started-at="2026-03-14T15:58:39 IST" name="beforetest" finished-at="2026-03-14T15:58:39 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@17d2ed1b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforetest -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestContext)[pri:0, instance:testcases.rediff.Homepage@ba2f4ec]" started-at="2026-03-14T15:58:39 IST" name="beforemethod" finished-at="2026-03-14T15:58:39 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@17d2ed1b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="homepage()[pri:0, instance:testcases.rediff.Homepage@ba2f4ec]" started-at="2026-03-14T15:58:39 IST" name="homepage" finished-at="2026-03-14T15:58:39 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homepage -->
+        <test-method is-config="true" signature="beforemethod(org.testng.ITestContext)[pri:0, instance:testcases.rediff.Homepage@ba2f4ec]" started-at="2026-03-14T15:58:39 IST" name="beforemethod" finished-at="2026-03-14T15:58:39 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@17d2ed1b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemethod -->
+        <test-method signature="addCart()[pri:0, instance:testcases.rediff.Homepage@ba2f4ec]" started-at="2026-03-14T15:58:39 IST" name="addCart" finished-at="2026-03-14T15:58:39 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addCart -->
+        <test-method is-config="true" signature="quit()[pri:0, instance:testcases.rediff.Homepage@ba2f4ec]" started-at="2026-03-14T15:58:39 IST" name="quit" finished-at="2026-03-14T15:58:39 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quit -->
+      </class> <!-- testcases.rediff.Homepage -->
+    </test> <!-- Homepage Test -->
+  </suite> <!-- Suite -->
+</testng-results>
